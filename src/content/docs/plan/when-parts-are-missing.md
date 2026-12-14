@@ -3,7 +3,7 @@ title: When parts are missing
 description: What to use when the recommended battery, controller, cable or fuse is not sold locally or not affordable, and what never to substitute.
 status: draft
 sidebar:
-  order: 11
+  order: 7
 sources:
   - title: Victron Energy, knowledge article, RV battery bank size (2026)
     url: https://www.victronenergy.com/knowledge-articles/2026/9/12/rv-battery-bank-size
@@ -46,7 +46,7 @@ sources:
 The code names the best common part for each job. In many places that part is not sold, or costs
 too much. This page gives the next-best choice, what it costs you, and what to do so it stays safe.
 The rules allow this: most part choices are **should** rules, so a different part is fine **with
-the reason written in the system documents** ([How the code works](/start-here/how-the-code-works/#how-a-rule-reads)).
+the reason written in the system documents** ([How the code works](/code/how-the-code-works/#how-a-rule-reads)).
 
 ## Quick guide
 
@@ -151,7 +151,7 @@ gives about **19 % less** than MPPT; at 75 °C (a hot panel in the tropics) they
 
 PWM is acceptable when **all** of these are true:
 
-- The system is small: one small panel ([Size A](/plan/system-sizes/#size-a-kit)), or a small
+- The system is small: one small panel ([Size A](/learn/system-sizes/#size-a-kit)), or a small
   Size B.
 - The panel matches the battery: **36 cells for 12 V, 72 cells for 24 V**. Modern 400-500 W panels
   (Vmp about 34-38 V) are not matched to 12 V and waste a large part of their power on PWM.
@@ -180,7 +180,7 @@ are not sold:
 - **Lights and USB charging** are easy everywhere: 12-24 V LED bulbs and USB-C outlets.
 - **AC appliances through an inverter** work, but the inverter uses power even when idle. Switch
   the inverter on only when needed ([LOAD-1.4](/code/outputs-and-loads/#load-14-inverters),
-  [the fridge problem](/plan/energy-and-load-budgets/#the-fridge-problem)).
+  [the fridge problem](/learn/energy-and-load-budgets/#the-fridge-problem)).
 - **"Solarised" AC appliances** (rewired for DC by a local technician) are common in some markets.
   Their safety and efficiency are unknown. Prefer a tested DC appliance or an inverter.
 

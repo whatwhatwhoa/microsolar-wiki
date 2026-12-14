@@ -3,11 +3,11 @@ title: Sizing panels and batteries
 description: Match panels and battery to your daily load, with simple rules for 400-500 W panels.
 status: draft
 sidebar:
-  order: 5
+  order: 2
 sources: []
 ---
 
-Start from your daily load in Wh (see [Energy and load budgets](/plan/energy-and-load-budgets/)).
+Start from your daily load in Wh (see [Energy and load budgets](/learn/energy-and-load-budgets/)).
 Panels are the "income" of the system and the battery is the "savings account".
 
 ## Panels: the income
@@ -42,8 +42,8 @@ performance, and widely available as commodity packs.
 
 | Panels (400-500 W each) | Battery | System size |
 |---|---|---|
-| 1 | about 2.5 kWh at 24 V | [Size B](/plan/system-sizes/#size-b-home) |
-| 2 or 3 | 5-7.5 kWh | [Size C](/plan/system-sizes/#size-c-home-plus) and up |
+| 1 | about 2.5 kWh at 24 V | [Size B](/learn/system-sizes/#size-b-home) |
+| 2 or 3 | 5-7.5 kWh | [Size C](/learn/system-sizes/#size-c-home-plus) and up |
 
 If you run a refrigerator or a desktop PC, plan on at least two panels.
 

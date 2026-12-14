@@ -3,7 +3,7 @@ title: STO-2 Battery fuse and isolator
 description: The main fuse at the battery - distance, interrupt rating, fuse types - and the battery isolator switch.
 status: draft
 sidebar:
-  order: 21
+  order: 6
 sources:
   - title: ABYC E-11 AC and DC Electrical Systems on Boats (2003)
     url: https://law.resource.org/pub/us/cfr/ibr/inc/ansi/abyc.e-11.2003.pdf

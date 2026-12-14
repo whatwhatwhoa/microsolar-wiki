@@ -3,7 +3,7 @@ title: Commissioning
 description: The checks before a new or changed system is handed over, and the record to leave behind.
 status: draft
 sidebar:
-  order: 10
+  order: 6
 sources:
   - title: IEC TS 62257-6:2015, Acceptance, operation, maintenance and replacement (preview)
     url: https://assets.vde-verlag.de/iec-normen/preview-pdf/info_iects62257-6%7Bed2.0%7Den.pdf

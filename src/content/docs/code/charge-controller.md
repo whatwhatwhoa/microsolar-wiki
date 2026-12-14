@@ -3,7 +3,7 @@ title: GEN-2 Charge controller
 description: Rules for the MPPT charge controller - type, settings, temperature limits and its battery fuse.
 status: draft
 sidebar:
-  order: 11
+  order: 4
 sources:
   - title: Victron SmartSolar MPPT 150/35 and 150/45 manual, Installation
     url: https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_150-35__150-45/en/installation.html
@@ -17,11 +17,11 @@ sources:
 ---
 
 The charge controller sits between the solar array and the battery. Background:
-[The parts of a system](/plan/parts-of-a-system/#mppt-charge-controllers).
+[The parts of a system](/learn/parts-of-a-system/#mppt-charge-controllers).
 
 ## GEN-2.1 MPPT above Size A
 
-**should** - Systems larger than [Size A](/plan/system-sizes/#size-a-kit) use an MPPT
+**should** - Systems larger than [Size A](/learn/system-sizes/#size-a-kit) use an MPPT
 controller, not PWM.
 
 *Why:* a PWM controller connects the panel straight to the battery and wastes the difference

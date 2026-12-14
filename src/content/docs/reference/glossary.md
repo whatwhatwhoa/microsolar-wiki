@@ -36,7 +36,7 @@ Power: how fast energy is used or made. Watts = volts × amps. A 24 V device tha
 ### Watt-hour (Wh) and kilowatt-hour (kWh)
 Energy: power over time. A 10 W router running for 24 hours uses 10 W × 24 h = 240 Wh.
 1 kWh = 1 000 Wh. Batteries and daily needs are counted in Wh or kWh
-([Energy and load budgets](/plan/energy-and-load-budgets/)).
+([Energy and load budgets](/learn/energy-and-load-budgets/)).
 
 ### Amp-hour (Ah)
 A battery's capacity in amps over time. Multiply by the battery voltage to get watt-hours: a
@@ -196,7 +196,7 @@ This wiki is for picogrids.
 
 ### System size (A-D)
 The wiki's four planning sizes, from a lights-and-phones kit to a community system
-([System sizes](/plan/system-sizes/)).
+([System sizes](/learn/system-sizes/)).
 
 ### Sun hours (peak sun hours)
 The hours of full, strong sun a panel gets in a day, added up. Used to estimate how much energy a

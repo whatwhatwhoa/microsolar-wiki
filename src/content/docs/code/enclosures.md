@@ -3,7 +3,7 @@ title: DIST-5 Enclosures
 description: Fire enclosures, covered terminals, protection against water and dust, and heat.
 status: draft
 sidebar:
-  order: 34
+  order: 12
 sources:
   - title: IEC 62368-1 classes and safeguards (UL tech brief)
     url: https://japan.ul.com/wp-content/uploads/sites/27/2014/06/1_techbrief_classandele_measurement.pdf

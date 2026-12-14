@@ -3,7 +3,7 @@ title: Connection order
 description: Which part to connect first and last - battery first, panels last - and why the order matters.
 status: draft
 sidebar:
-  order: 1
+  order: 5
 sources:
   - title: Victron SmartSolar MPPT 150/35 and 150/45 manual, Installation
     url: https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_150-35__150-45/en/installation.html

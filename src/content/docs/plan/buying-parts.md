@@ -3,7 +3,7 @@ title: Buying parts
 description: What off-grid solar markets normally sell, where to find each part, the fakes to watch for, and simple checks before you pay.
 status: draft
 sidebar:
-  order: 10
+  order: 6
 sources:
   - title: GOGLA, Global Off-Grid Solar Market Report, Sales and Impact Data H2 2024
     url: https://gogla.org/wp-content/uploads/2025/05/GOGLA_Sales-and-Impact-Report-H2-2024.pdf
@@ -41,7 +41,7 @@ Most off-grid solar sold worldwide is small. In 2024, the companies in the GOGLA
 association sold 9.3 million kits: 5.6 million solar lanterns, 1.9 million small multi-light kits
 and 1.7 million solar home systems. Fewer than 27 000 of those had 100 W of panel or more.
 
-Systems the size of this wiki's [Size B and C](/plan/system-sizes/) are mostly **built from
+Systems the size of this wiki's [Size B and C](/learn/system-sizes/) are mostly **built from
 separate parts**: a panel, a battery, a controller and lights, bought separately and put together
 by a local vendor. Studies put this "mix-and-match" share at half or more of home systems in some
 countries. So the parts you buy, and the checks on this page, decide most of the system's quality.

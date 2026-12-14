@@ -3,7 +3,7 @@ title: STO-3 Battery placement
 description: Where a battery may and may not go in a home or community building, and what goes around it.
 status: draft
 sidebar:
-  order: 22
+  order: 7
 sources:
   - title: IEC 62485-5:2020, Safe operation of stationary lithium-ion batteries (preview)
     url: https://assets.vde-verlag.de/iec-normen/preview-pdf/info_iec62485-5%7Bed1.0%7Db.pdf

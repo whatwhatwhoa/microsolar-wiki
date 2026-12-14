@@ -3,7 +3,7 @@ title: A day with solar
 description: What one panel and one battery do for a household, from sunset to morning, with the numbers behind it.
 status: draft
 sidebar:
-  order: 2
+  order: 3
 sources:
   - title: LEDVANCE LED Star Classic A 9 W, 12-36 V AC/DC
     url: https://www.ledvance.com/shortlink/4058075757622
@@ -95,12 +95,12 @@ Using the method of the [System estimator](/plan/system-estimator/):
   panel gives about four times that, so the battery refills even on a cloudy day, and there is
   room to add a second fan or a laptop later.
 
-That puts this household between [Size A and Size B](/plan/system-sizes/). With a full-size panel
+That puts this household between [Size A and Size B](/learn/system-sizes/). With a full-size panel
 and a 24 V battery, it is built as Size B from the start, so it can grow without tearing anything
 out.
 
 ## Next
 
-- [Parts of a system](/plan/parts-of-a-system/): what each box does.
-- [Energy and load budgets](/plan/energy-and-load-budgets/): add up your own devices.
+- [Parts of a system](/learn/parts-of-a-system/): what each box does.
+- [Energy and load budgets](/learn/energy-and-load-budgets/): add up your own devices.
 - [System estimator](/plan/system-estimator/): get a battery and panel size from your list.

@@ -3,7 +3,7 @@ title: DIST-2 Wiring
 description: Wire size from the fuse, voltage drop by length, cable type, colours, crimping and terminations.
 status: draft
 sidebar:
-  order: 31
+  order: 9
 sources:
   - title: ABYC E-11 AC and DC Electrical Systems on Boats (2003)
     url: https://law.resource.org/pub/us/cfr/ibr/inc/ansi/abyc.e-11.2003.pdf

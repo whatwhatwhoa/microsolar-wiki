@@ -3,7 +3,7 @@ title: Solar with grid backup (DC)
 description: A DC-only system that runs on solar and the battery, and falls back to a mains power supply when the battery runs low, with no inverter.
 status: draft
 sidebar:
-  order: 9
+  order: 5
 sources:
   - title: MEAN WELL DR-RDN20 redundancy module, specification
     url: https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF

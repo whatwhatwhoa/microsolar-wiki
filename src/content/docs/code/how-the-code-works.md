@@ -3,7 +3,7 @@ title: How the code works
 description: How this wiki turns into a code you can build to and check against, and what it is based on.
 status: about
 sidebar:
-  order: 3
+  order: 0
 ---
 
 This wiki is growing into a **code**: a short set of numbered rules for small DC solar systems,

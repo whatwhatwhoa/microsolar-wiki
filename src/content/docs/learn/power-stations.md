@@ -3,7 +3,7 @@ title: Why not a power station?
 description: When a sealed portable power station makes sense, and why a DC system usually wins for homes.
 status: draft
 sidebar:
-  order: 8
+  order: 4
 sources: []
 ---
 
@@ -35,6 +35,6 @@ screen, lots of ports, panel in and AC out. For some uses they are fine. But if 
 - Emergency backup for a small apartment
 - Places where nobody is going to wire anything, ever
 
-That is [Size A](/plan/system-sizes/#size-a-kit) and the low end of Size B. For anything
+That is [Size A](/learn/system-sizes/#size-a-kit) and the low end of Size B. For anything
 that looks like infrastructure, a simple DC system built from commodity parts is usually cheaper,
 more efficient and longer-lived, even if the power station looks easier on day one.

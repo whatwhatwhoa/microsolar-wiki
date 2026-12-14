@@ -3,7 +3,7 @@ title: GEN-1 Solar array
 description: Rules for panels, panel voltage in the cold, the PV disconnect, PV cable, parallel panels and surge protection.
 status: draft
 sidebar:
-  order: 10
+  order: 3
 sources:
   - title: Victron SmartSolar MPPT 150/35 and 150/45 manual, Installation
     url: https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_150-35__150-45/en/installation.html
@@ -20,7 +20,7 @@ sources:
 ---
 
 The solar array is the panels, their frames and mounting, and the cable down to the charge
-controller. Background: [The parts of a system](/plan/parts-of-a-system/#solar-panels).
+controller. Background: [The parts of a system](/learn/parts-of-a-system/#solar-panels).
 
 ## GEN-1.1 Panel voltage in the cold
 
