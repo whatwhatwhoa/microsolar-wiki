@@ -49,6 +49,8 @@ Your charge controller's manual has the final word. The three makers checked her
 
 ## Steps to connect
 
+First do the [Before power](/install/commissioning/#before-power) checks on Commissioning.
+
 ```mermaid
 flowchart TD
   A["1 · Everything open:<br/>isolator, PV disconnect, branch fuses, inverter off"] --> B["2 · Main fuse and isolator<br/>to the battery"]

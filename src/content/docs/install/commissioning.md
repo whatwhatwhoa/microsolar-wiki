@@ -18,6 +18,8 @@ with the battery isolator open, then step by step with power on.
 
 ## Before power
 
+Do these checks before the [steps to connect](/install/connection-order/#steps-to-connect) on Connection order.
+
 1. **Compare with the diagram.** Every fuse and cable matches the
    [wiring diagram](/code/labels-and-documents/#sys-21-wiring-diagram).
 2. **Fuse ratings.** Each fuse is no bigger than its wire allows
@@ -30,12 +32,13 @@ with the battery isolator open, then step by step with power on.
 
 ## With power
 
-1. Close the battery isolator. The controller and the board start without warnings.
-2. Close the PV disconnect. The controller shows charging in daylight.
-3. **At every outlet:** measure the voltage and the polarity.
-4. **Branch trip test** (fixed wiring): a short at the far end of each branch trips it, and the
+Power up by [Connection order](/install/connection-order/#steps-to-connect) steps 5 (battery
+isolator) and 8 (PV disconnect). Then:
+
+1. **At every outlet:** measure the voltage and the polarity.
+2. **Branch trip test** (fixed wiring): a short at the far end of each branch trips it, and the
    user can reset it.
-5. **Under load:** run the usual loads for 30 minutes and feel every connection for heat.
+3. **Under load:** run the usual loads for 30 minutes and feel every connection for heat.
 
 ## Hand over
 
