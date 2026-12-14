@@ -18,7 +18,7 @@ If your income is too low, your battery is always broke.
 Most places get 4-6 "sun hours" a day on average. A 450 W panel × 5 sun hours ≈ 2.2 kWh per day.
 
 **Shading**
-Panels are very sensitive to partial shade: see [Why shade matters](/install/mounting-panels/#why-shade-matters).
+Panels are very sensitive to partial shade: see [Why shade matters](/install/mounting-panels/#why-shade-matters-so-much).
 
 ## Battery: the savings account
 
