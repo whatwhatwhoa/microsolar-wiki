@@ -29,6 +29,23 @@ screen, lots of ports, panel in and AC out. For some uses they are fine. But if 
    vendor-specific. If the vendor changes its product line or stops supporting older models, you
    are stuck. Commodity 24 V or 48 V gear lets you mix parts from many suppliers.
 
+## Box or commodity parts
+
+For a [Size A](/learn/system-sizes/#size-a-kit) system, the two ways to build compare like this:
+
+| | All-in-one box (solar power bank, power station) | Commodity parts (panel + battery + simple distribution) |
+|---|---|---|
+| Setup | Fast. Little training. Everything plugs into one place. | More care: parts are mounted, labelled and routed. |
+| Where power is | Near the box only | Lights and outlets where people use them |
+| When a part fails | Often the whole unit is replaced | Only that part is replaced |
+| Solar input | Often a maker-only connector with a narrow voltage range | Any standard panel |
+| Growing later | Hard: buy another box | Add a panel, a branch, or move up to Size B |
+| Best when | Speed matters more than repair; the system is an appliance | An installer or NGO is involved; repair and growth matter |
+
+All-in-one boxes have the lowest price at the start but the least usable energy, and they are hard
+to expand. Commodity parts cost more at the start but give more usable energy, better placed lights
+and outlets, and a much longer life.
+
 ## Where they do make sense
 
 - Short trips and portable work
