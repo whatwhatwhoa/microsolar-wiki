@@ -23,7 +23,7 @@ sources:
 ---
 
 The battery is the most dangerous part of the system: it stores all the energy, all the time.
-Background: [Sizing panels and batteries](/plan/sizing-panels-and-batteries/#battery-the-savings-account).
+Background: [The parts of a system](/learn/parts-of-a-system/#batteries).
 
 ## STO-1.1 Lithium iron phosphate
 
