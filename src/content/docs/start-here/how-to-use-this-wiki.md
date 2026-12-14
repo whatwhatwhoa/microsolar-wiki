@@ -1,6 +1,6 @@
 ---
 title: How to use this wiki
-description: What this wiki covers, who it is for, and how to read its pages.
+description: What this wiki covers, the order to read it in, and where to start.
 status: about
 sidebar:
   order: 1
@@ -13,19 +13,28 @@ to about 5 kWh: from a kit for one room to a home with a fridge.
 
 ```mermaid
 flowchart LR
-  A["Start here<br/>A day with solar"] --> B["Plan<br/>size, voltage, estimator"]
-  B --> C["Buy parts<br/>checks, alternatives"]
-  C --> D["Install<br/>tools, wiring, connection order"]
-  D --> E["Commission<br/>test before use"]
-  E --> F["Maintain<br/>checks, troubleshooting"]
-  G["The code<br/>numbered rules"] -.-> B
-  G -.-> D
+  L["Learn<br/>how it works"] --> P["Plan<br/>your system"]
+  P --> I["Install"]
+  I --> K["Keep it<br/>running"]
+  C["The code<br/>rules to check against"] -.->|check| P
+  C -.->|check| I
 ```
 
-## How the pages work
+The first time, read the sidebar in order: it follows this path. Check your plan and your
+installation against the code before you connect a battery.
 
-- **Follow the sidebar in order** the first time: learn how it works, plan, install, keep it
-  running. Check your plan and your installation against the code before you connect a battery.
+## Where to start
+
+- **I want to understand how it works.** Read [Learn how it works](/learn/parts-of-a-system/).
+- **I am planning a system.** Read [Plan your system](/plan/plan-your-system/), then use the
+  [System estimator](/plan/system-estimator/).
+- **I am installing one.** Start with [Tools and materials](/install/tools/), then read the
+  install pages in order.
+- **I am checking a system against the rules.** Read
+  [How the code works](/code/how-the-code-works/), then the [Safety model](/code/safety-model/).
+
+Two more things:
+
 - **Every page lists its sources** at the bottom: standards, manufacturer manuals and safety
   bodies. Check the numbers against your own parts' manuals.
 - **A "Draft" banner** means the page has not been checked against its sources yet. Do not

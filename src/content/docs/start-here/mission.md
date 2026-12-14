@@ -54,3 +54,8 @@ is a good foundation:
 - How PV systems work
 
 This guide assumes a rudimentary understanding of these topics.
+
+## Next
+
+- [A day with solar](/start-here/a-day-with-solar/): what one panel and one battery do for a
+  household.
