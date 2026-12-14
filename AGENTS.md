@@ -21,9 +21,12 @@ what a fuse does; they do not read schematics or datasheets.
 
 ## Pages
 - One topic per page, under `src/content/docs/<section>/`. Sections, in reading order:
-  start-here, plan (concepts and choices), code (the rules), install, maintain (operate and
-  maintain), reference (standards map, glossary). The sidebar builds itself; `sidebar.order`
-  sets the order inside a section.
+  start-here, learn (how it works), plan (decisions and buying), install, maintain (keep it
+  running), code (the rules; after maintain in the sidebar because plans and installations are
+  checked against it), reference (standards map, glossary). Sidebar order is reading order, so
+  next/previous links follow the path. The code's sidebar is listed by hand in
+  `astro.config.mjs` (a new code page must be added there); the other sections build
+  themselves, with `sidebar.order` setting the order inside a section.
 - Copy `templates/page.md`. Frontmatter:
   - `status: draft` (default) shows a "not checked yet" banner; `reviewed` needs at least one
     source and a `reviewed:` date (the build fails otherwise); `about` is for pages with no
