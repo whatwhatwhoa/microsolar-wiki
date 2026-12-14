@@ -42,6 +42,4 @@ installer. Switch the battery off before touching any terminal.
 
 ## When a fuse blows
 
-A blown fuse is doing its job. Before replacing it, find out why: a damaged cord, a new device that
-draws too much, water in a box. Replace it only with **the same rating**, never a bigger fuse and
-never a piece of wire.
+See [Loads cut out](/maintain/troubleshooting/#loads-cut-out) in Troubleshooting.

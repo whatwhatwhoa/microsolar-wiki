@@ -88,8 +88,8 @@ Cheap PWM controllers skip this step and waste a large part of the panel's outpu
 anything bigger than a small kit.
 
 **Sizing**
-Match the MPPT output current to your battery voltage and panel wattage. A 450 W panel charging
-a 24 V battery needs about 20 A of output headroom.
+The [System estimator](/plan/system-estimator/#worked-example) works out the controller current
+from your panels and battery voltage.
 
 ## Batteries
 
@@ -98,8 +98,7 @@ around it.
 
 - **LiFePO₄ is the standard for off-grid:** safe, long-lasting, stable, and available worldwide.
 - **Voltage:** 24 V for homes. See [Choose a system voltage](/plan/choose-a-system-voltage/).
-- **Capacity:** 2.0-2.5 kWh covers minimal home needs; 5 kWh is a comfortable home system;
-  5-10+ kWh is community or multi-room scale.
+- **Capacity:** see [System sizes](/learn/system-sizes/#the-sizes-at-a-glance).
 
 ## Distribution
 
