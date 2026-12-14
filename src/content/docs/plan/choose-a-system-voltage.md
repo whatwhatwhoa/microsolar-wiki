@@ -3,7 +3,7 @@ title: Choose a system voltage
 description: 12 V, 24 V or 48 V, how the choice changes wire size and safety, and one native pack or two packs in series.
 status: draft
 sidebar:
-  order: 4
+  order: 1
 sources:
   - title: Victron Energy, Wiring Unlimited, DC wiring
     url: https://victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/dc-wiring.html
@@ -34,12 +34,12 @@ most homes the answer is **24 V**.
 | **24 V** | Homes, the practical baseline: laptops, fans, monitors, small DC fridges | Easy wiring, easy parts, efficient distribution. Pairs naturally with 400-500 W panels. |
 | **48 V** | Larger loads: cooking, refrigeration, desktop computers, anything regularly over 1 kW | Lower current for the same power. Needs more care with touch safety (below). |
 
-See [System sizes](/plan/system-sizes/) for which voltage goes with which size. As demand grows,
+See [System sizes](/learn/system-sizes/) for which voltage goes with which size. As demand grows,
 systems move from 12 to 24 to 48 V.
 
 ## Steps
 
-1. **Find your system size** on [System sizes](/plan/system-sizes/). It suggests a voltage.
+1. **Find your system size** on [System sizes](/learn/system-sizes/). It suggests a voltage.
 2. **Work out the current of your biggest loads.** Current = power ÷ voltage. Compare it with
    the [worked example](#worked-example): if 12 V needs cable thicker than you can buy and crimp
    locally, move up to 24 V.

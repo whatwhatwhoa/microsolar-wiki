@@ -3,7 +3,7 @@ title: DIST-3 Connectors and outlets
 description: One connector family per voltage, ratings, unplugging under load, and cords.
 status: draft
 sidebar:
-  order: 32
+  order: 10
 sources:
   - title: Summary of IEC TS 62257-9-8 (VeraSol)
     url: https://verasol.org/wp-content/uploads/import/Summary-of-IEC-62257-9-8.pdf

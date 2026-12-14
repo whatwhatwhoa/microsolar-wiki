@@ -3,7 +3,7 @@ title: STO-1 Battery and BMS
 description: What battery to buy - chemistry, listings, what its battery management system must do, and the maker's short-circuit figure.
 status: draft
 sidebar:
-  order: 20
+  order: 5
 sources:
   - title: IEC 62619:2022 Ed 2, Secondary lithium cells and batteries for industrial applications (preview)
     url: https://assets.vde-verlag.de/iec-normen/preview-pdf/info_iec62619%7Bed2.0%7Db.pdf

@@ -3,7 +3,7 @@ title: The mission
 description: Why this guide exists, the principles it follows, and who it is for.
 status: about
 sidebar:
-  order: 1
+  order: 2
 ---
 
 ## Foreword

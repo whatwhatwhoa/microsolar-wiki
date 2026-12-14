@@ -35,7 +35,7 @@ replaced.
 | **ABYC E-11** (boats, US) | AC and DC electrical systems on boats | Battery fuse within 175 mm, crimping, terminals per stud, cable support, voltage drop 3 % / 10 % |
 | **ISO 10133** (small craft) | Extra-low-voltage DC installations on boats | Battery fuse within 200 mm, fuse never above the wire, colours, disconnect without tools |
 | US NEC (cross-check) | US building wiring | Small-wire fuse limits, Class 2 power-limited circuits, PV conductor sizing |
-| World Bank / ESMAP Multi-Tier Framework | Measuring household energy access | The MTF tier each [system size](/plan/system-sizes/) is designed to deliver |
+| World Bank / ESMAP Multi-Tier Framework | Measuring household energy access | The MTF tier each [system size](/learn/system-sizes/) is designed to deliver |
 
 ## Field practice
 

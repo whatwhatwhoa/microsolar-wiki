@@ -8,7 +8,7 @@ sources: []
 ---
 
 A DC solar system isn't complicated once you understand what each part does and how they fit
-together. Every system has the same four parts, and [the code](/start-here/how-the-code-works/)
+together. Every system has the same four parts, and [the code](/code/how-the-code-works/)
 is organized the same way:
 
 | Part | What it does | Includes |
@@ -136,5 +136,5 @@ need to run each day.
 | Phones, laptops, tablets | USB-C PD makes this easy. No inverter needed. |
 | Fans | 24 V DC fans are efficient and cheap. A big comfort upgrade for little energy. |
 | Computers, mini PCs | A 10-25 W mini PC suits remote work or community centres. Low idle power means much longer battery life. |
-| Refrigeration | The tipping point. See [the fridge problem](/plan/energy-and-load-budgets/#the-fridge-problem). Small DC fridges exist but are expensive; AC fridges need careful management or an inverter that switches on only when needed. |
+| Refrigeration | The tipping point. See [the fridge problem](/learn/energy-and-load-budgets/#the-fridge-problem). Small DC fridges exist but are expensive; AC fridges need careful management or an inverter that switches on only when needed. |
 | Water pumps | Surge currents, lift height limits, and a need for stable power. 48 V is almost always the right choice. |

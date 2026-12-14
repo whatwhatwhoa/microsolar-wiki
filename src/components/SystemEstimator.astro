@@ -309,7 +309,7 @@ const groups = Object.entries(GROUPS).map(([g, label]) => ({
 			r.anyAc
 				? card('Inverter', `at least ${power(r.inverterW)}`, `for ${power(r.acPeakW)} of AC devices${r.acSurgeW > r.acPeakW ? `, surge ${power(r.acSurgeW)}` : ''}; on ${num(r.invHours, 1)}${nb}h a day`)
 				: '',
-			card('System size', `<a href="/plan/system-sizes/#size-${r.size.toLowerCase()}-${{ A: 'kit', B: 'home', C: 'home-plus', D: 'community' }[r.size]}">Size ${r.size}</a>`,
+			card('System size', `<a href="/learn/system-sizes/#size-${r.size.toLowerCase()}-${{ A: 'kit', B: 'home', C: 'home-plus', D: 'community' }[r.size]}">Size ${r.size}</a>`,
 				{ A: 'Kit', B: 'Home', C: 'Home Plus', D: 'Community: beyond this wiki today' }[r.size]),
 			card('MTF capacity tier', r.mtfTier ? `Tier ${r.mtfTier}` : 'Below Tier 1',
 				'what these loads need (power and energy only)'),

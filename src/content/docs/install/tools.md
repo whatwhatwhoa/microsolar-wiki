@@ -3,7 +3,7 @@ title: Tools and materials
 description: The tools an installer needs for a small DC system, what each one is for, and cheaper options that still do the job.
 status: draft
 sidebar:
-  order: 0
+  order: 1
 sources:
   - title: Victron Energy, Wiring Unlimited (rev 04, PDF)
     url: https://www.victronenergy.com.au/upload/documents/Wiring-Unlimited.pdf

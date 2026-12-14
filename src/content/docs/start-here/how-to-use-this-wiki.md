@@ -24,8 +24,8 @@ flowchart LR
 
 ## How the pages work
 
-- **Follow the sidebar in order** the first time: plan, choose parts, install, then read the
-  safety pages before you connect a battery.
+- **Follow the sidebar in order** the first time: learn how it works, plan, install, keep it
+  running. Check your plan and your installation against the code before you connect a battery.
 - **Every page lists its sources** at the bottom: standards, manufacturer manuals and safety
   bodies. Check the numbers against your own parts' manuals.
 - **A "Draft" banner** means the page has not been checked against its sources yet. Do not

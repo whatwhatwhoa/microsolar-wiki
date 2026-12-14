@@ -98,7 +98,7 @@ that limit is clear to everyone, Size A works very well.
 | Best when | Speed matters more than repair; the system is an appliance | An installer or NGO is involved; repair and growth matter |
 
 All-in-one boxes have the lowest price at the start but the least usable energy, and they are hard
-to expand: see [Why not a power station?](/plan/power-stations/). Commodity parts cost more at the
+to expand: see [Why not a power station?](/learn/power-stations/). Commodity parts cost more at the
 start but give more usable energy, better placed lights and outlets, and a much longer life. A
 Size A system built from commodity parts is a first step to Size B without tearing anything out.
 [A day with solar](/start-here/a-day-with-solar/) shows one such household.

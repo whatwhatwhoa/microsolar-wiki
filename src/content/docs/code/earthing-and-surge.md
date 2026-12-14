@@ -3,7 +3,7 @@ title: DIST-4 Earthing and surge
 description: One earth point for the DC negative, bonding metal parts, and when the system may float.
 status: draft
 sidebar:
-  order: 33
+  order: 11
 sources:
   - title: Victron Wiring Unlimited, Ground, earth and electrical safety
     url: https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/ground,-earth-and-electrical-safety.html

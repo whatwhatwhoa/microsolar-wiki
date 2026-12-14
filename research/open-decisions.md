@@ -15,7 +15,7 @@ updated; the reason goes into the rule's *Why*.
   picogrid safety study (`safety-model.md`).
 - **Battery fuse distance** (STO-2.1): 200 mm (ISO 10133 / ABYC) rather than the RV standard's
   457 mm.
-- **System sizes** (plan/system-sizes): Size A-D replace "Tier 0-3" (clash with the World Bank
+- **System sizes** (learn/system-sizes): Size A-D replace "Tier 0-3" (clash with the World Bank
   MTF tiers). Ranges reconcile two versions of the owner's notes: B 1-2.5 kWh, C 2.5-5 kWh.
 - **Owner's Lark pages not yet exported**: Introduction; Distribution subpages (wiring standards,
   connectors and plugs, protection and fuses, outlets, splicing, DC breaker); Battery Storage;

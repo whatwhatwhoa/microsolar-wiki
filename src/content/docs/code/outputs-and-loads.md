@@ -3,7 +3,7 @@ title: LOAD-1 Outputs and loads
 description: Rules for 12 V and USB outputs, converters, appliances and inverters.
 status: draft
 sidebar:
-  order: 40
+  order: 13
 sources:
   - title: Summary of IEC TS 62257-9-8 (VeraSol)
     url: https://verasol.org/wp-content/uploads/import/Summary-of-IEC-62257-9-8.pdf
@@ -39,7 +39,7 @@ safely. 100 W is the limited-power level (PS2) in IEC 62368-1 and IEC 62368-3.
 **should** - Loads that can run on DC are run on DC. Inverters are only for loads that need AC.
 
 *Why:* an inverter loses energy all day just by being on. For a fridge, the idle loss can exceed
-what the fridge uses ([the fridge problem](/plan/energy-and-load-budgets/#the-fridge-problem)).
+what the fridge uses ([the fridge problem](/learn/energy-and-load-budgets/#the-fridge-problem)).
 
 ## LOAD-1.4 Inverters
 

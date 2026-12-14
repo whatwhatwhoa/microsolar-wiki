@@ -3,7 +3,7 @@ title: DIST-1 Fuses and breakers
 description: Where fuses go, how to size them to the wire, DC and interrupt ratings, and branch classes.
 status: draft
 sidebar:
-  order: 30
+  order: 8
 sources:
   - title: ISO 10133:2012, Small craft - extra-low-voltage DC installations (preview)
     url: https://cdn.standards.iteh.ai/samples/45867/0dceabde692c42a2abe7f580f3b099ff/ISO-10133-2012.pdf

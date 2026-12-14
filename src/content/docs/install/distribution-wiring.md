@@ -3,7 +3,7 @@ title: Distribution wiring
 description: Recommended cable, fuses and layout from the battery to every outlet, what to buy, and how to check cable before you use it.
 status: draft
 sidebar:
-  order: 3
+  order: 4
 sources:
   - title: Top Cable, Topflex VV-F (H05VV-F) datasheet
     url: https://www.topcable.com/downloads/pdf/en/topcable-datasheet-topflex-vv-f-h05vv-f-en.pdf

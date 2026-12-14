@@ -192,7 +192,7 @@ export function estimate(rowsIn: Row[], s: Settings): Result {
 		warnings.push({
 			level: 'caution',
 			text: 'An AC fridge keeps the inverter on all day. A DC fridge of the same size usually needs a smaller battery and fewer panels.',
-			href: '/plan/energy-and-load-budgets/#the-fridge-problem',
+			href: '/learn/energy-and-load-budgets/#the-fridge-problem',
 			link: 'The fridge problem',
 		});
 	}
@@ -200,7 +200,7 @@ export function estimate(rowsIn: Row[], s: Settings): Result {
 		warnings.push({
 			level: 'caution',
 			text: 'This needs more than 5 kWh of battery. That is Size D, beyond what this wiki covers today. Cut or move loads, or plan with an experienced installer.',
-			href: '/plan/system-sizes/#size-d-community',
+			href: '/learn/system-sizes/#size-d-community',
 			link: 'Size D',
 		});
 	}
