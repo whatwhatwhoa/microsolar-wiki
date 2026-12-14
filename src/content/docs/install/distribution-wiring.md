@@ -243,11 +243,4 @@ values. Use plastic boxes for junctions; the distribution board itself must be a
 
 ## When parts are hard to find
 
-- **No flexible cord?** Single-core flexible cable (H07V-K) in conduit is a good substitute. If
-  only solid house wire is sold, use it only for fixed runs in conduit that never move, ending in
-  junction boxes with pressure-plate or lever terminals. Change to stranded cable before any crimp
-  lug, fuse holder or device. Write the reason in the system documents.
-- **No DC breakers?** Blade fuses and fuse blocks from any auto-parts shop are better anyway at
-  12 and 24 V.
-- **No busbar?** A blade fuse block with a built-in negative bus does both jobs.
-- More: [When parts are missing](/plan/when-parts-are-missing/).
+No flexible cord, DC breakers or busbar for sale? See [When parts are missing](/plan/when-parts-are-missing/#cable).

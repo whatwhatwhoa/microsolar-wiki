@@ -54,7 +54,7 @@ the reason written in the system documents** ([How the code works](/code/how-the
 |---|---|---|
 | LiFePO₄ battery ([STO-1.1](/code/battery-pack/#sto-11-lithium-iron-phosphate)) | Deep-cycle lead-acid: tubular flooded or gel. A car or truck battery only as a stopgap. | Home-made packs from salvaged laptop or vehicle cells |
 | MPPT charge controller ([GEN-2.1](/code/charge-controller/#gen-21-mppt-above-size-a)) | PWM controller, for small systems with a matched panel | A controller with no battery-type setting for your battery |
-| Fine-stranded copper cable | Single-core flexible cable in conduit; solid wire only in fixed conduit runs ([details](/install/distribution-wiring/#when-parts-are-hard-to-find)) | Copper-clad aluminium (CCA), unmarked speaker wire |
+| Fine-stranded copper cable | Single-core flexible cable in conduit; solid wire only in fixed conduit runs ([details](#cable)) | Copper-clad aluminium (CCA), unmarked speaker wire |
 | DC-rated fuses and fuse holders | Automotive blade fuses (32 V) from an auto-parts shop, at 12 V and 24 V | Glass fuses with no DC rating; wire or foil in a fuse holder; AC-only breakers |
 | DC outlets of one family per voltage | Any polarised, latching DC connector, the same one throughout | Mains (AC) sockets and plugs for DC ([DIST-3.1](/code/connectors-and-outlets/#dist-31-one-connector-family-per-voltage)) |
 | Efficient DC appliances | AC appliances through a good inverter, used on a schedule | "Solarised" AC appliances rewired for DC by someone without the maker's design |
@@ -159,6 +159,13 @@ PWM is acceptable when **all** of these are true:
 
 Check that a controller sold as MPPT really is one: see [Buying parts](/plan/buying-parts/#checks-before-you-pay).
 
+## Cable
+
+- **No flexible cord?** Single-core flexible cable (H07V-K) in conduit is a good substitute. If
+  only solid house wire is sold, use it only for fixed runs in conduit that never move, ending in
+  junction boxes with pressure-plate or lever terminals. Change to stranded cable before any crimp
+  lug, fuse holder or device. Write the reason in the system documents.
+
 ## Fuses and breakers
 
 - **Auto-parts shops sell good DC fuses.** Blade fuses (rated 32 V DC) and their holders suit 12 V
@@ -170,6 +177,9 @@ Check that a controller sold as MPPT really is one: see [Buying parts](/plan/buy
 - **The main battery fuse has no cheap substitute.** It must break the battery's short-circuit
   current ([STO-2.2](/code/battery-fuse-and-isolator/#sto-22-interrupt-rating-above-the-batterys-short-circuit-current)).
   Buy it from a known maker, even if everything else is local.
+- **No DC breakers?** Blade fuses and fuse blocks from any auto-parts shop are better anyway at
+  12 and 24 V.
+- **No busbar?** A blade fuse block with a built-in negative bus does both jobs.
 
 ## Appliances
 
