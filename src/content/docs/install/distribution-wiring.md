@@ -1,6 +1,6 @@
 ---
 title: Distribution wiring
-description: Recommended cable, fuses and layout from the battery to every outlet, what to buy, and how to check cable before you use it.
+description: Recommended cable, fuses and layout from the battery to every outlet, and how to check cable before you use it.
 status: draft
 sidebar:
   order: 4
@@ -107,6 +107,7 @@ smallest wire; the length may make it bigger.
   be about 3 times longer. At 12 V, halve every length.
 - In practice, **2.5 mm² for every standard and power branch** is the simple choice: it covers
   most rooms and is sold everywhere.
+- Which cable type to buy for indoor, outdoor and panel runs: [What cable to buy](/plan/buying-parts/#what-cable-to-buy).
 
 :::note[8 A fuses]
 Blade fuses, the commonest small DC fuse, come in 7.5 A and 10 A but **not 8 A**. Until the code
@@ -130,28 +131,7 @@ A 1.5 mm² cord is rated 16 A alone. Six of them bundled under a 40 °C roof car
 branch cables run together, or cables cross a hot roof, use 2.5 mm².** (The grouping factors come
 from an unofficial copy of IEC 60364-5-52, not the standard itself.)
 
-## What cable to buy
-
-| Cable (code on the sheath) | What it is | Use it for |
-|---|---|---|
-| **H05VV-F** (or 60227 IEC 53) | Round flexible cord, fine strands, PVC | **Indoor branches and cords.** The best all-round choice. |
-| **H07RN-F** (or 60245 IEC 66) | Heavy rubber flexible cable | **Outdoor runs**, cords walked on, wet places |
-| **H1Z2Z2-K** or "PV1-F" solar cable | Single core, tinned copper, UV and water resistant | **Panel cables**, any run in sun or buried; one red and one black |
-| **H07V-K** single core | Flexible single core, no sheath | Inside conduit, boxes, and short links on the board |
-| Automotive cable (FLRY, GPT, TXL) | Single core, thin insulation, rated 60 V | Short links in the battery box; in conduit inside a building |
-| Welding cable (H01N2-D) | Very flexible, thick rubber | Battery and inverter leads |
-
-Avoid:
-
-- **Solid-core house wire** (H07V-U, twin-and-earth, NYM). Solid copper cracks under crimps and
-  works loose in screw terminals; all the solar and marine guides read ask for stranded cable
-  ([DIST-2.3](/code/wiring/#dist-23-stranded-copper-cable)). Twin-and-earth also has a thin bare
-  earth wire that tempts people to use it as the negative.
-- **Unmarked "speaker" or zip cord.** It is often copper-clad aluminium with no rating. Use it only
-  if it is marked copper with a voltage and current rating.
-- **Copper-clad aluminium (CCA)** of any kind: see [Buying parts](/plan/buying-parts/#why-cca-cable-matters).
-
-### Check the cable before you use it
+## Check the cable before you use it
 
 The size printed on a cable is a name, not a measurement. The standard defines each size by its
 **maximum resistance**. Fake cable is sold in many countries: in the UK, cable sold as 1.5 mm²

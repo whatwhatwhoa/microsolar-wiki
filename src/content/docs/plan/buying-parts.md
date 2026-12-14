@@ -1,6 +1,6 @@
 ---
 title: Buying parts
-description: What off-grid solar markets normally sell, where to find each part, the fakes to watch for, and simple checks before you pay.
+description: What off-grid solar markets normally sell, where to find each part, the fakes to watch for, simple checks before you pay, and which cable to buy.
 status: draft
 sidebar:
   order: 6
@@ -29,6 +29,12 @@ sources:
   - title: Trojan Battery, Flooded Battery Quick Start Guide
     url: https://ressupply.com/documents/trojan_battery/Flooded_Battery_Quick_Start_Guide.pdf
     note: rested voltage of a flooded battery at 100 % and 50 % charge
+  - title: Top Cable, Topflex VV-F (H05VV-F) datasheet
+    url: https://www.topcable.com/downloads/pdf/en/topcable-datasheet-topflex-vv-f-h05vv-f-en.pdf
+    note: the flexible cord recommended for indoor branches
+  - title: Quality Standards for Solar Home Systems (GTZ, 2000), via energypedia
+    url: https://energypedia.info/wiki/Standards_for_System_Installation_and_Wiring
+    note: house wiring for solar home systems - stranded cable
 ---
 
 The parts this wiki recommends are common, but so are fakes and look-alikes. This page tells you
@@ -95,6 +101,29 @@ Copper-clad aluminium cable has an aluminium core with a thin copper skin. It co
 63 % as well as copper: a cable sold as 25 mm² CCA carries about what 16 mm² copper does. A fuse
 chosen for the label size then does not protect it, and the joints corrode where aluminium meets
 copper lugs. The code requires copper ([DIST-2.3](/code/wiring/#dist-23-stranded-copper-cable)).
+
+## What cable to buy
+
+| Cable (code on the sheath) | What it is | Use it for |
+|---|---|---|
+| **H05VV-F** (or 60227 IEC 53) | Round flexible cord, fine strands, PVC | **Indoor branches and cords.** The best all-round choice. |
+| **H07RN-F** (or 60245 IEC 66) | Heavy rubber flexible cable | **Outdoor runs**, cords walked on, wet places |
+| **H1Z2Z2-K** or "PV1-F" solar cable | Single core, tinned copper, UV and water resistant | **Panel cables**, any run in sun or buried; one red and one black |
+| **H07V-K** single core | Flexible single core, no sheath | Inside conduit, boxes, and short links on the board |
+| Automotive cable (FLRY, GPT, TXL) | Single core, thin insulation, rated 60 V | Short links in the battery box; in conduit inside a building |
+| Welding cable (H01N2-D) | Very flexible, thick rubber | Battery and inverter leads |
+
+Avoid:
+
+- **Solid-core house wire** (H07V-U, twin-and-earth, NYM). Solid copper cracks under crimps and
+  works loose in screw terminals; all the solar and marine guides read ask for stranded cable
+  ([DIST-2.3](/code/wiring/#dist-23-stranded-copper-cable)). Twin-and-earth also has a thin bare
+  earth wire that tempts people to use it as the negative.
+- **Unmarked "speaker" or zip cord.** It is often copper-clad aluminium with no rating. Use it only
+  if it is marked copper with a voltage and current rating.
+- **Copper-clad aluminium (CCA)** of any kind: see [Why CCA cable matters](#why-cca-cable-matters) above.
+
+Before you use a reel, test it: [Check the cable before you use it](/install/distribution-wiring/#check-the-cable-before-you-use-it).
 
 ## Buy for repair
 
