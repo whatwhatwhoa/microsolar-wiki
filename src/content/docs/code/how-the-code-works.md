@@ -6,6 +6,10 @@ sidebar:
   order: 0
 ---
 
+Read this section after you plan a system and before you buy the parts. Read it again before you
+connect a battery. The plan and install pages link to the rule IDs here, so you can check each
+step against its rule.
+
 This wiki is growing into a **code**: a short set of numbered rules for small DC solar systems,
 like a wiring code but written for picogrids. A community can build to it, and someone else can
 check the result against it.
