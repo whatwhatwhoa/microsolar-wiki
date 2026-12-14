@@ -86,7 +86,8 @@ Set the meter to **DC volts** (V with a straight line). Red probe on +, black on
    joint in turn: the bad one shows most of the drop and is usually warm.
 
 **Checking a fuse:** take it out first. Set the meter to continuity (beep) or ohms. A good fuse
-beeps or reads close to 0 Ω. A fuse that blew has a cause: find it before you put in a new one.
+beeps or reads close to 0 Ω. A blown fuse is doing its job. Before replacing it, find out why: a
+damaged cord, a new device that draws too much, water in a box.
 
 ## The battery is not charging
 
